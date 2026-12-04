@@ -18,6 +18,10 @@ When the IC dependencies change, copy its Cargo.lock over here and rebuild.
 
 Needs an ssh key with admin access to the DFINITY mainnet nodes in the ssh agent.
 
+## Test a change
+
+Edit the code in `../ic`, rebuild, run `check --fresh`, look at `failures.tsv`.
+
 ## Build
 
 ```
@@ -45,10 +49,6 @@ From this directory, in this order:
 For a partial run, download only chunk K of M: `download --chunk 1/100`.
 
 `check` without `--fresh` resumes an interrupted run.
-
-## Test a change
-
-Edit the code in `../ic`, rebuild, run `check --fresh`, look at `failures.tsv`.
 
 ## More
 
