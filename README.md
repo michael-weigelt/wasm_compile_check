@@ -52,5 +52,11 @@ For a partial run, download only chunk K of M: `download --chunk 1/100`.
 
 ## More
 
-`./target/release/wasm_compile_check <subcommand> --help` lists the files each
-subcommand reads and writes.
+Find the modules that take the longest to validate / compile / combined using:
+
+`grep -v '^#' timings.tsv | sort -t$'\t' -k2,2gr | head -n 10`
+
+`grep -v '^#' timings.tsv | sort -t$'\t' -k3,3gr | head -n 10`
+
+`grep -v '^#' timings.tsv | awk -F'\t' -v OFS='\t' '{print $0, $2+$3}' | sort -t$'\t' -k4,4gr | head -n 10`
+
