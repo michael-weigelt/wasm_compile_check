@@ -1,0 +1,10 @@
+target/
+ssh_sockets/
+modules/
+nodes.tsv
+hashes.tsv
+nodes.full.tsv
+hashes.full.tsv
+failures.tsv
+timings.tsv
+known_hosts
