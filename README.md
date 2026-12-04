@@ -14,7 +14,7 @@ some_dir/
 ```
 
 `Cargo.lock` was seeded from `ic` commit `1c1731ae61f4709ad364622afb882a6b27181148`.
-When the IC dependencies change, copy its Cargo.lock over here and rebuild. 
+When the IC dependencies change, copy its `Cargo.lock` over here and rebuild. 
 
 Needs an ssh key with admin access to the DFINITY mainnet nodes in the ssh agent.
 
@@ -40,7 +40,7 @@ From this directory, in this order:
 ```
 
 1. `nodes`: finds one DFINITY node per subnet → `nodes.tsv`
-2. `hashes`: collects all module hashes → `hashes.tsv`
+2. `hashes`: collects all unique module hashes → `hashes.tsv`
 3. `download`: downloads the modules → `modules/`
 4. `check`: validates and compiles them → `failures.tsv`, `timings.tsv`
 
